@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Oven&Bakery - Equipamiento</title>
+
+  <!-- Tipografía -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Oven&Bakery</a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Abrir menú">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#" class="nav-link active" data-filter="all">Todos</a>
+        <a href="#" class="nav-link" data-filter="hornos">Hornos</a>
+        <a href="#" class="nav-link" data-filter="espigueros">Espigueros</a>
+        <a href="#" class="nav-link" data-filter="amasadoras">Amasadoras</a>
+        <a href="#" class="nav-link" data-filter="batidoras">Batidoras</a>
+      </nav>
+
+      <div class="header-actions">
+        <input id="searchInput" class="search" type="search" placeholder="Buscar producto...">
+        <button id="cartBtn" class="btn primary">
+          Carrito (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <h1>Equipamiento profesional para panadería</h1>
+      <p>Hornos, espigueros, amasadoras y batidoras industriales. Rendimiento y durabilidad premium.</p>
+      <div class="hero-cta">
+        <a href="#productos" class="btn">Ver Productos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container">
+    <section id="productos" class="products">
+      <h2>Nuestros productos</h2>
+
+      <div class="controls">
+        <div class="filters" id="filterChips">
+          <!-- Filtros dinámicos -->
+        </div>
+      </div>
+
+      <div id="productGrid" class="product-grid">
+        <!-- Cards desde script.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL PRODUCTO -->
+  <div id="productModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close" aria-label="Cerrar">✕</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modalImage" src="" alt="">
+        </div>
+        <div class="modal-body">
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+          <p class="price" id="modalPrice"></p>
+          <div class="modal-actions">
+            <button id="addCart" class="btn">Agregar al carrito</button>
+            <button id="cotizar" class="btn outline">Pedir cotización</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANEL CARRITO -->
+  <div id="cartPanel" class="cart-panel hidden">
+    <div class="cart-header">
+      <h4>Carrito</h4>
+      <button id="closeCart" class="modal-close" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div>Total: <strong id="cartTotal">$0</strong></div>
+      <div>
+        <button id="checkout" class="btn primary">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Lupita Gourmet. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <a href="#">Aviso de privacidad</a>
+        <a href="#">Políticas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
